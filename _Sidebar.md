@@ -1,1 +1,1 @@
-[Getting started](/)
+[Getting started](https://github.com/smpl/mydi/wiki)
