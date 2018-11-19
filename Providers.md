@@ -1,6 +1,6 @@
 Провайдеры это основной инструмент по расширению возможностей библиотеки.
 
-Провайдер это объект реализующий [ProviderInterface](../src/ProviderInterface.php).
+Провайдер это объект реализующий [ProviderInterface](https://github.com/smpl/mydi/blob/master/src/ProviderInterface.php).
 
 В комплекте с библиотекой идет набор необходимых провайдеров которые могут быть вам полезны.
 
