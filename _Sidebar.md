@@ -1,5 +1,6 @@
 * [Getting started](https://github.com/smpl/mydi/wiki)
 * [Провайдеры](Providers(Провайдеры))
-  * [test]()
-  * [test]()
+  * [Autowire](Autowire)
+  * [KeyValue](KeyValue)
+  * [DynamicFile](DynamicFile)
 * [Загрузчики](Loaders(Загрузчики))
