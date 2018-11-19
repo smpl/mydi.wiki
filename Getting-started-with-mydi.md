@@ -1,12 +1,11 @@
-# Getting started with mydi
-## Установка
+# Установка
 С помощью [composer](https://getcomposer.org). 
 ```
 composer require smpl/mydi
 ```
 Требуется PHP 7.0 или выше.
 
-## Настройка
+# Настройка
 
 Для вашего удобства рекомендую сделать отдельный файл с настройками mydi, который будет возвращать Container, пример файла.
 
