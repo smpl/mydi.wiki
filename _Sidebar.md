@@ -1,3 +1,5 @@
 * [Getting started](https://github.com/smpl/mydi/wiki)
 * [Провайдеры](Providers(Провайдеры))
+  * [test]()
+  * [test]()
 * [Загрузчики](Loaders(Загрузчики))
