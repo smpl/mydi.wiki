@@ -4,3 +4,7 @@
   * [KeyValue](KeyValue)
   * [DynamicFile](DynamicFile)
 * [Загрузчики](Loaders(Загрузчики))
+  * [Service]()
+  * [Factory]()
+  * [Alias]()
+  * [Reflection]()
