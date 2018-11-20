@@ -24,15 +24,20 @@ return new \Smpl\Mydi\Container(... $providers);
 ```php
 // app/di.php
 
+use Psr\Container\ContainerInterface;
+use Smpl\Mydi\Container;
+use Smpl\Mydi\Loader\Service;
+use Smpl\Mydi\Provider\KeyValue;
+
 $providers = [];
-$providers[] = new \Smpl\Mydi\Provider\KeyValue([
+$providers[] = new KeyValue([
     'db_type' => 'mysql',
     'db.username' => 'root',
     'db.password' => 'password',
     'db_host' => '127.0.0.1'
 ]);
-$providers[] = new \Smpl\Mydi\Provider\KeyValue([
-    [\PDO::class] => new \Smpl\Mydi\Loader\Service(function (\Psr\Container\ContainerInterface $container) {
+$providers[] = new KeyValue([
+    [\PDO::class] => new Service(function (ContainerInterface $container) {
         $type = $container->get('db_type');
         $name = $container->get('db_name');
         $username = $container->get('db_username');
@@ -43,5 +48,5 @@ $providers[] = new \Smpl\Mydi\Provider\KeyValue([
     })
 ]);
 
-return new \Smpl\Mydi\Container(... $providers);
+return new Container(... $providers);
 ```
