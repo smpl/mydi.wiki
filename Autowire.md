@@ -14,3 +14,5 @@ class Magic
 $arg1 = $container->get(\stdClass::class);
 $arg2 = $container->get('arg2'); 
 ```
+
+В случае если у класса нет конструктора, то он будет просто создан.
