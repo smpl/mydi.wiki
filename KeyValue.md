@@ -54,7 +54,7 @@ use Smpl\Mydi\Container;
 use Smpl\Mydi\Provider\KeyValue;
 
 $providers = [];
-$providers[] = KeyValue::fromJson(__DIR__ . '/example.json');
+$providers[] = KeyValue::fromPhp(__DIR__ . '/example.php');
 $container = new Container(... $providers);
 
 $container->get('username'); // root
@@ -62,6 +62,8 @@ $container->get('password'); // 12345
 ```
 
 ## Любой формат файла
+
+Разные разработчики предпочитают разные форматы конфигурационных файлов (YAML, ENV, INI и тд.) для их поддержки вам надо будет установить соответствующий парсер (reader) этого формата, который после его разбора возвращает массив ключ значения, а далее на основе массива уже создать KeyValue.
 
 ## Ручная настройка сложных зависимостей.
 
