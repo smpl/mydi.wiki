@@ -91,13 +91,14 @@ $providers[] = new KeyValue([
         $username = $container->get('db_username');
         $password = $container->get('db_password');
         $host = $container->get('db_host');
-        $pdo = new \PDO("{$type}:dbname={$name};host={$host};charset=UTF8", $username, $password);
+        $dsn = "{$type}:dbname={$name};host={$host};charset=UTF8";
+        $pdo = new \PDO($dsn, $username, $password);
         return $pdo;
     })
 ]);
 
 $container = new Container(... $providers);
-$container->get(\PDO::class); // Вызовется анонимная функция которая вернет объект $pdo
+$container->get(\PDO::class); // Вызовется анонимная функция
 ```
 
 Подробней смотри [загрузчики](Loaders.md)
