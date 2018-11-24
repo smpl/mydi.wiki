@@ -5,11 +5,11 @@
 
 $providers = [];
 $providers[] = new \Smpl\Mydi\Provider\KeyValue([
-    'key' => 'value',
+    'key' => 'some value',
     'isDev' => false
 ]);
 $container = new \Smpl\Mydi\Container(... $providers);
-$container->get('key');   // 'value'
+$container->get('key');   // some value
 $container->get('isDev'); // false
 ```
 
