@@ -97,7 +97,7 @@ $providers[] = new KeyValue([
 ]);
 
 $container = new Container(... $providers);
-$container->get(\PDO::class); // Вызовется анонимная функция(аргументом которой будет текущий $container) которая вернет объект $pdo
+$container->get(\PDO::class); // Вызовется анонимная функция которая вернет объект $pdo
 ```
 
 Подробней смотри [загрузчики](Loaders.md)
