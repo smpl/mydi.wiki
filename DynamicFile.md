@@ -58,4 +58,4 @@ $providers[] = new DynamicFile(__DIR__ . '/dynamic');
 $container = new Container(... $providers);
 $container->get(\PDO::class); // Вызовется анонимная функция
 ```
-Подробней смотри [загрузчики](Loaders) и [KeyValue](KeyValue)
+Подробней смотри [загрузчики](Loaders) и [KeyValue](KeyValue) и [Service](Service)
