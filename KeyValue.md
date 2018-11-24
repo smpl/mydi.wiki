@@ -9,7 +9,7 @@ $providers[] = new \Smpl\Mydi\Provider\KeyValue([
     'isDev' => false
 ]);
 $container = new \Smpl\Mydi\Container(... $providers);
-$container->get('key');   // value
+$container->get('key');   // 'value'
 $container->get('isDev'); // false
 ```
 
