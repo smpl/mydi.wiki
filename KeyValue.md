@@ -98,7 +98,7 @@ $container->get('password'); // 12345
 
 ## Ручная настройка сложных зависимостей.
 
-В качестве значения можно использовать загрузчики которые помогут создавать объекты с зависимостями, например подключение к базе данных зависит от разных параметров, которые могут поставляться другими провайдерами.
+В качестве значения можно использовать загрузчик, который поможет получить другие зависимости.
 
 ```php
 // app/di.php
@@ -132,7 +132,7 @@ $container = new Container(... $providers);
 $container->get(\PDO::class); // Вызовется анонимная функция
 ```
 
-Подробней смотри [загрузчики](Loaders.md)
+Подробней смотри [загрузчики](Loaders.md) и [Service](Service)
 
 ## transformClosureToService
 
@@ -162,3 +162,5 @@ $container->get('with auto transform');               // 1
 $closure = $container->get('without auto transform'); // Closure
 $closure($container);                                 // 2
 ```
+
+Подробней смотри [загрузчики](Loaders.md) и [Service](Service)
