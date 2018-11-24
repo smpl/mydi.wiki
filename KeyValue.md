@@ -8,7 +8,9 @@ $providers[] = new \Smpl\Mydi\Provider\KeyValue([
     'key' => 'value',
     'isDev' => false
 ]);
-return new \Smpl\Mydi\Container(... $providers);
+$container = new \Smpl\Mydi\Container(... $providers);
+$container->get('key');   // value
+$container->get('isDev'); // false
 ```
 
 ## JSON File
