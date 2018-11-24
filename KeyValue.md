@@ -64,10 +64,11 @@ $container->get('password'); // 12345
 ## Любой формат файла
 
 Разные разработчики предпочитают разные форматы конфигурационных файлов (YAML, ENV, INI и тд.), для их чтения 
-используются различные парсеры, которые обычно возвращают конфигурацию в виде массива ключ => значение.
+используются различные парсеры.
 
 Нужно на основе результата парсинга создать провайдер KeyValue, пример для YAML
 
+Установим парсер, если не установлен
 ```
 composer require symfony/yaml
 ```
@@ -87,9 +88,11 @@ use Symfony\Component\Yaml\Yaml;
 
 $providers = [];
 $providers[] = new KeyValue(Yaml::parseFile(__DIR__ . '/example.yaml'));
-return new Container(... $providers);
-```
+$container = new Container(... $providers);
 
+$container->get('username'); // root
+$container->get('password'); // 12345
+```
 
 ## Ручная настройка сложных зависимостей.
 
