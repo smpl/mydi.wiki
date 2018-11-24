@@ -59,3 +59,11 @@ $container = new Container(... $providers);
 $container->get(\PDO::class); // Вызовется анонимная функция
 ```
 Подробней смотри [загрузчики](Loaders) и [KeyValue](KeyValue) и [Service](Service)
+
+## transformClosureToService
+
+Метод провайдера transformClosureToService активирует возможность преобразования анонимной функции в загрузчик Service, некоторым может понравится такой "сахар".
+
+[Смотри пример в KeyValue](https://github.com/smpl/mydi/wiki/KeyValue#transformclosuretoservice) принцип тот же.
+
+Подробней смотри [загрузчики](Loaders) и [Service](Service)
