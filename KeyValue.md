@@ -108,3 +108,28 @@ $container->get(\PDO::class); // Вызовется анонимная функ�
 В предыдущем примере для создания \PDO::class мы использовали загрузчик Service, многие люди не хотят это указывать вручную и предпочитают чтобы любые анонимные функции, автоматически оборачивались в этот загрузчик.
 
 Метод провайдера transformClosureToService активирует возможность преобразования анонимной функции в загрузчик Service, некоторым может понравится такой "сахар".
+
+```php
+// app/di.php
+
+use Psr\Container\ContainerInterface;
+use Smpl\Mydi\Container;
+use Smpl\Mydi\Provider\KeyValue;
+
+$withTransorm = new KeyValue([
+    'with auto transform' => function (ContainerInterface $container) {
+        return 1;
+    }
+]);
+$withTransorm->transformClosureToService();
+$withoutTransform = new KeyValue([
+    'without auto transform' => function (ContainerInterface $container) {
+        return 2;
+    }
+]);
+$container = new Container($withTransorm, $withoutTransform);
+
+$container->get('with auto transform');               // 1
+$closure = $container->get('without auto transform'); // Closure
+$closure($container);                                 // 2
+```
