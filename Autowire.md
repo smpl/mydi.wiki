@@ -1,5 +1,5 @@
 Этот провайдер проверяет существование класса, если он существует то, на основе полного имени класса создает загрузчик Reflection который будет загружать этот класс.
 
-Пример использование в [Getting started](https://github.com/smpl/mydi/wiki#%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
+Пример использование в [Getting started](https://github.com/smpl/mydi/wiki)
 
 Подробней смотрите [загрузчики](Loaders) и [Reflection](Reflection)
