@@ -63,7 +63,33 @@ $container->get('password'); // 12345
 
 ## Любой формат файла
 
-Разные разработчики предпочитают разные форматы конфигурационных файлов (YAML, ENV, INI и тд.) для их поддержки вам надо будет установить соответствующий парсер (reader) этого формата, который после его разбора возвращает массив ключ значения, а далее на основе массива уже создать KeyValue.
+Разные разработчики предпочитают разные форматы конфигурационных файлов (YAML, ENV, INI и тд.), для их чтения 
+используются различные парсеры, которые обычно возвращают конфигурацию в виде массива ключ => значение.
+
+Нужно на основе результата парсинга создать провайдер KeyValue, пример для YAML
+
+```
+composer require symfony/yaml
+```
+
+```yaml
+# app/example.yaml
+username: root
+password: 12345
+```
+
+```php
+// app/di.php
+
+use Smpl\Mydi\Container;
+use Smpl\Mydi\Provider\KeyValue;
+use Symfony\Component\Yaml\Yaml;
+
+$providers = [];
+$providers[] = new KeyValue(Yaml::parseFile(__DIR__ . '/example.yaml'));
+return new Container(... $providers);
+```
+
 
 ## Ручная настройка сложных зависимостей.
 
