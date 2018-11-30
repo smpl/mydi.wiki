@@ -12,6 +12,8 @@ $providers = [];
 return new \Smpl\Mydi\Container(... $providers);
 ```
 
+Подключаем в начале вашей единой точке входа
+
 ## Используйте ::class
 
 Я рекомендую для имен контейнеров по возможности использовать ::class чтобы имена представляли FQCN (Full Quality Class Name).
