@@ -14,6 +14,18 @@ return new \Smpl\Mydi\Container(... $providers);
 
 Подключаем в начале вашей единой точке входа
 
+```php
+// public/index.php
+
+use Psr\Container\ContainerInterface;
+
+require __DIR__ . '/../vendor/autoload.php';
+/** @var ContainerInterface $container */
+$container = require __DIR__ . '/../app/di.php';
+
+// use container
+```
+
 ## Используйте ::class
 
 Я рекомендую для имен контейнеров по возможности использовать ::class чтобы имена представляли FQCN (Full Quality Class Name).
