@@ -8,3 +8,4 @@
   * [Factory](Factory)
   * [Alias](Alias)
   * [Reflection](Reflection)
+* [Практические советы](Practice)
