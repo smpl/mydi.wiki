@@ -28,18 +28,22 @@ class B{}
 
 Теперь нужно сделать файл с настройками, который вернет нам Container:
 ```php
-# app/di.php
+// app/di.php
+use Smpl\Mydi\Container;
+use Smpl\Mydi\Provider\Autowire;
 
 $providers = [];
-$providers[] = new \Smpl\Mydi\Provider\Autowire();
-return new \Smpl\Mydi\Container(... $providers);
+$providers[] = new Autowire();
+return new Container(... $providers);
 ```
 
 Теперь осталось все это использовать:
 ```php
 // public/index.php
+use Psr\Container\ContainerInterface;
+
 require __DIR__ . '/../vendor/autoload.php';
-/** @var \Psr\Container\ContainerInterface $container */
+/** @var ContainerInterface $container */
 $container = require __DIR__ . '/../app/di.php';
 
 $a = $container->get(A::class);
