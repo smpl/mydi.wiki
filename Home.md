@@ -48,3 +48,5 @@ $container = require __DIR__ . '/../app/di.php';
 
 $a = $container->get(A::class);
 ```
+
+Основная конфигурация описывается в **app/di.php** с помощью различных [провайдеров](Providers).
