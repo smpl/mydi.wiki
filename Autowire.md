@@ -2,4 +2,4 @@
 
 Пример использование в [Getting started](https://github.com/smpl/mydi/wiki)
 
-Подробней смотрите [загрузчики](Loaders) и [Reflection](Reflection)
+Подробней смотрите [загрузчики](Loaders)
