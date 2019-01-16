@@ -25,10 +25,12 @@ class A
         $this->b = $b;
     }
 }
-
+```
+```php
 // src/B.php
 class B{}
-
+```
+```php
 // app/di.php
 use Smpl\Mydi\Container;
 use Smpl\Mydi\Provider\Autowire;
@@ -36,7 +38,8 @@ use Smpl\Mydi\Provider\Autowire;
 $providers = [];
 $providers[] = new Autowire();
 return new Container(... $providers);
-
+```
+```php
 // public/index.php
 use Psr\Container\ContainerInterface;
 
