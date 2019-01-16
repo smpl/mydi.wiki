@@ -9,6 +9,11 @@ composer require smpl/mydi
 
 Допустим есть объект A который зависит от B и нам нужно получить объект A.
 
+Для этого нам надо:
+1. Создать файлы с классами A (src/A.php) и B (src/B.php)
+2. Сделаем файл (app/di.php) который вернет объект реализующий ContainerInterface.
+3. Пример использования (public/index.php).
+
 ```php
 // src/A.php
 class A
@@ -20,14 +25,10 @@ class A
         $this->b = $b;
     }
 }
-```
-```php
+
 // src/B.php
 class B{}
-```
 
-Теперь нужно сделать файл с настройками, который вернет нам Container:
-```php
 // app/di.php
 use Smpl\Mydi\Container;
 use Smpl\Mydi\Provider\Autowire;
@@ -35,10 +36,7 @@ use Smpl\Mydi\Provider\Autowire;
 $providers = [];
 $providers[] = new Autowire();
 return new Container(... $providers);
-```
 
-Теперь осталось все это использовать:
-```php
 // public/index.php
 use Psr\Container\ContainerInterface;
 
