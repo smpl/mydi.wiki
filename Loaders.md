@@ -6,4 +6,3 @@
 1. [Service](Service)
 2. [Factory](Factory)
 3. [Alias](Alias)
-4. [Reflection](Reflection)
