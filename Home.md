@@ -35,7 +35,7 @@ use Smpl\Mydi\Container;
 use Smpl\Mydi\Provider\Autowire;
 
 $providers = [];
-$providers[] = new Autowire();
+$providers[] = Autowire::withoutCache();
 return new Container(... $providers);
 ```
 ```php
