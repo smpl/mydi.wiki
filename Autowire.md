@@ -13,7 +13,7 @@ ReaderInterface по умолчанию использует ReflectionClass д�
 
 ## withoutCache
 
-Для создания Autowire необходимо первым аргументом передать ReaderInterface, для простоты сделан метод который упрощает его создание и его вызов равносилен:
+Этот метод синтаксический сахар для следующего:
 
 ```php
 
@@ -21,5 +21,4 @@ use Smpl\Mydi\Provider\Autowire;
 use Smpl\Mydi\Provider\Autowire\Reader\WithoutCache;
 
 $autowire = new Autowire(new WithoutCache());
-$autowire = Autowire::withoutCache();
 ```
