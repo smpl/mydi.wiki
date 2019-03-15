@@ -1,0 +1,1 @@
+KeyValueTransform полностью повторяет [KeyValue](KeyValue) с одним отличие, любую анонимную функцию(Closure) он автоматически превращает в [Service Loader](Service)
