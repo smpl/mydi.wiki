@@ -3,6 +3,8 @@
   * [Autowire](Autowire)
   * [KeyValue](KeyValue)
   * [DynamicFile](DynamicFile)
+  * [KeyValueTransform](KeyValueTransform)
+  * [DynamicFileTranform](DynamicFileTranform)
 * [Загрузчики](Loaders)
   * [Service](Service)
   * [Factory](Factory)
