@@ -5,6 +5,8 @@
 1. [Autowire](Autowire)
 2. [KeyValue](KeyValue)
 3. [DynamicFile](DynamicFile)
+4. [KeyValueTransform](KeyValueTransform)
+5. [DynamicFileTransform](DynamicFileTransform)
 
 Вы сами выбираете какие провайдеры использовать, также вы можете создавать свои провайдеры реализуя **ProviderInterface** и подключая их **Container**.
 
