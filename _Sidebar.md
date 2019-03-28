@@ -4,7 +4,7 @@
   * [KeyValue](KeyValue)
   * [DynamicFile](DynamicFile)
   * [KeyValueTransform](KeyValueTransform)
-  * [DynamicFileTranform](DynamicFileTranform)
+  * [DynamicFileTransform](DynamicFileTransform)
 * [Загрузчики](Loaders)
   * [Service](Service)
   * [Factory](Factory)
